@@ -66,6 +66,11 @@ td {
     flex-direction: column-reverse;
   }
 }
+.job-market {
+  font-weight: 600;
+  color: #a51c30;
+}
+
 .self-author {
   font-weight: 600;
 }
