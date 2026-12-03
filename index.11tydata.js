@@ -27,6 +27,14 @@ function authorList(authors) {
 module.exports = {
     news:[
         {
+            title: "Became a PhD candidate.",
+            date: "12-02-2026",
+        },
+        {
+            title: "Presented a poster about SABLE at <a href=\"https://2026.mwpls.org/\">MWPLS 2026</a>.",
+            date: "11-06-2026",
+        },
+        {
             title: "Our paper on SABLE was <s>conditionally</s> accepted to CGO 2027.",
             date: "08-04-2026",
         },
@@ -35,7 +43,7 @@ module.exports = {
             date: "02-26-2026",
         },
         {
-            title: "Presenting poster about SABLE at MWPLS 2024.",
+            title: "Presenting poster about SABLE at <a href=\"https://pl.cs.uchicago.edu/PLSummit/2024/\">MWPLS 2024</a>.",
             date: "10-28-2024",
         },
         {

@@ -72,6 +72,11 @@ td {
     flex-direction: column-reverse;
   }
 }
+.job-market {
+    @include bold;
+    color: #a51c30;
+}
+
 .self-author {
     @include bold;
 }
